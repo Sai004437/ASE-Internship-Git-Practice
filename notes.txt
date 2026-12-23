@@ -1,0 +1,3 @@
+Git saves snapshots of a project called commits, so you can go back to earlier versions.
+git add stages changes, and git commit saves them with a message.
+A branch is a separate line of work, so you can build features without changing main.
